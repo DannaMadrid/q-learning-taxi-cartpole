@@ -1,0 +1,3 @@
+-r interfaz/requirements.txt
+matplotlib>=3.8
+jupyter
