@@ -1,0 +1,52 @@
+{
+  "entorno": "CartPole-v1",
+  "gymnasium": "1.4.0",
+  "semilla": 1,
+  "hiperparametros": {
+    "episodios": 6000,
+    "alpha": 0.1,
+    "gamma": 0.99,
+    "epsilon_inicial": 1.0,
+    "epsilon_minimo": 0.0,
+    "decaimiento": 0.999
+  },
+  "divisiones": [
+    3,
+    3,
+    6,
+    12
+  ],
+  "limites": [
+    2.4,
+    2.0,
+    0.2095,
+    3.0
+  ],
+  "forma_Q": [
+    648,
+    2
+  ],
+  "episodio_checkpoint": 3200,
+  "validacion_checkpoint": 499.8,
+  "eval_q": {
+    "recompensa media": 498.5,
+    "desv. estándar": 6.697655250801273,
+    "tasa de éxito (500 pasos)": 0.94,
+    "pasos medios": 498.5,
+    "mín. pasos": 460.0
+  },
+  "eval_final": {
+    "recompensa media": 152.62,
+    "desv. estándar": 21.42441729815905,
+    "tasa de éxito (500 pasos)": 0.0,
+    "pasos medios": 152.62,
+    "mín. pasos": 89.0
+  },
+  "eval_aleatorio": {
+    "recompensa media": 22.3,
+    "desv. estándar": 12.488782845805952,
+    "tasa de éxito (500 pasos)": 0.0,
+    "pasos medios": 22.3,
+    "mín. pasos": 8.0
+  }
+}

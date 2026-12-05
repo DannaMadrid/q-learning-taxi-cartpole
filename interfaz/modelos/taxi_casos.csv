@@ -1,0 +1,6 @@
+episodio,paso,s,a,s_sig,r,Q_anterior,max_Q_sig,objetivo,error_td,Q_nuevo,terminal,truncado,exploró,epsilon,caso
+1,1,182,3,162,-1,0.0,0.0,-1.0,-1.0,-0.1,False,False,True,1.0,1. Primera actualización
+1,5,182,4,182,-10,0.0,0.0,-10.0,-10.0,-1.0,False,False,True,1.0,2. Primera penalización (−10)
+12,84,418,5,410,20,0.0,0.0,20.0,20.0,2.0,True,False,True,0.9890548353295384,"3. Primera entrega exitosa (+20, terminal)"
+216,63,379,0,479,-1,2.20841198,10.434062,9.32972138,7.1213094,2.9205429200000004,False,False,True,0.8064546837933352,4. El futuro ya tiene valor (propagación)
+4990,1,232,2,252,-1,6.366004782644034,7.440590345265383,6.366184441812729,0.00017965916869489007,6.366022748560904,False,False,False,0.01,5. Actualización tardía (casi convergida)

@@ -1,0 +1,33 @@
+{
+  "entorno": "Taxi-v4",
+  "gymnasium": "1.4.0",
+  "semilla": 42,
+  "hiperparametros": {
+    "episodios": 5000,
+    "alpha": 0.1,
+    "gamma": 0.99,
+    "epsilon_inicial": 1.0,
+    "epsilon_minimo": 0.01,
+    "decaimiento": 0.999
+  },
+  "forma_Q": [
+    500,
+    6
+  ],
+  "eval_q": {
+    "recompensa media": 8.05,
+    "desv. estándar": 2.5201210488804104,
+    "tasa de éxito": 1.0,
+    "pasos medios": 12.95,
+    "recogidas/entregas penalizadas (media)": 0.0,
+    "pasos medios en episodios exitosos": 12.95
+  },
+  "eval_aleatorio": {
+    "recompensa media": -768.37,
+    "desv. estándar": 110.97261970068257,
+    "tasa de éxito": 0.07,
+    "pasos medios": 196.0,
+    "recogidas/entregas penalizadas (media)": 63.76,
+    "pasos medios en episodios exitosos": 142.85714285714286
+  }
+}
